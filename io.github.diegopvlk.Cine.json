@@ -1,7 +1,7 @@
 {
     "id": "io.github.diegopvlk.Cine",
     "runtime": "org.gnome.Platform",
-    "runtime-version": "51",
+    "runtime-version": "50",
     "sdk": "org.gnome.Sdk",
     "command": "cine",
     "finish-args": [
@@ -293,8 +293,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/diegopvlk/Cine",
-                    "tag": "v1.9.1",
-                    "commit": "d496d4fd526e935ce5f7451ec41cdac2240fbac5"
+                    "tag": "v1.9.2",
+                    "commit": "b325d54184fa73c3a59b46874d87e58f140abf2d"
                 }
             ]
         }
