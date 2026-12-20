@@ -293,8 +293,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/diegopvlk/Cine",
-                    "tag": "v1.9.3",
-                    "commit": "c64f7bfe10ad9b16cf6fc03362b63760d5e30609"
+                    "tag": "v1.9.4",
+                    "commit": "bc651b5c982f2893b027f5ec9ce7063c9ebc9404"
                 }
             ]
         }
